@@ -1,0 +1,60 @@
+{
+  "model": "MOSAIC",
+  "dataset": "FathomNet 2026 (32 categories)",
+  "num_known_classes": 32,
+  "cat_names": [
+    "amphipod",
+    "anemone",
+    "barnacle",
+    "benthic worm",
+    "bivalve",
+    "black coral",
+    "bony fish",
+    "brittle star",
+    "calycophoran siphonophore",
+    "chiton",
+    "crab",
+    "feather star",
+    "hydroid",
+    "isopod",
+    "jelly",
+    "larvacean",
+    "octopus",
+    "physonect siphonophore",
+    "pyrosome",
+    "sea cucumber",
+    "sea fan",
+    "sea pen",
+    "sea slug",
+    "sea snail",
+    "sea squirt",
+    "sea star",
+    "shrimp",
+    "soft coral",
+    "sponge",
+    "squat lobster",
+    "stony coral",
+    "urchin"
+  ],
+  "unknown_threshold": 0.6,
+  "osr": {
+    "auroc": 0.3204117100582331,
+    "oscr": 0.006666666666666667,
+    "fpr95": 1.0
+  },
+  "enhancement": {
+    "psnr": 8.525232862918935,
+    "ssim": 0.051546012150480394
+  },
+  "few_shot": {
+    "acc": 0.20799999967217445,
+    "ci95": 0.009292963310658833
+  },
+  "ablation": {
+    "Full MOSAIC": 0.3204117100582331,
+    "w/o Uncertainty Propagation": 0.7061575691659303,
+    "w/o Adaptive Gate": 0.7072640427797793,
+    "w/o Prototype Memory": 0.3204117100582331
+  },
+  "best_val_acc": 0.010666666666666666
+}
